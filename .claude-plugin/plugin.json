@@ -1,0 +1,10 @@
+{
+  "name": "app-store-check",
+  "version": "1.0.0",
+  "description": "Check an iOS, iPadOS or macOS app against Apple's App Review Guidelines and upload requirements: 88 checks, evidence for each, report-only, in your language.",
+  "author": { "name": "MagnusMagi", "url": "https://github.com/MagnusMagi" },
+  "homepage": "https://github.com/MagnusMagi/app-store-check",
+  "repository": "https://github.com/MagnusMagi/app-store-check",
+  "license": "MIT",
+  "keywords": ["app-store", "app-review", "ios", "compliance", "checklist", "expo", "react-native", "flutter", "claude-code", "skill"]
+}

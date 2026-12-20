@@ -1,0 +1,12 @@
+{
+  "name": "app-store-check",
+  "description": "app-store-check: an App Review Guidelines check for Claude Code.",
+  "owner": { "name": "MagnusMagi", "url": "https://github.com/MagnusMagi" },
+  "plugins": [
+    {
+      "name": "app-store-check",
+      "source": "./",
+      "description": "Check an iOS, iPadOS or macOS app against Apple's App Review Guidelines and upload requirements."
+    }
+  ]
+}
