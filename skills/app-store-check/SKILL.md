@@ -69,6 +69,9 @@ the headings and fixed phrases below too. Keep guideline numbers, code and paths
 
 5. **Report**, then ask which ones the user wants fixed.
 
+If the user shares an **"Information Needed" message** (Guideline 2.1), skip the full scan: write the recording plan and the
+answers to its numbered questions as above, from the code, ready to paste both as the reply and into the Notes field.
+
 If the user shares a **rejection message**, skip the full scan: read the full text of the guidelines it cites, find the cause
 in the code, and give the fix and a short English reply to App Review. If the rejection looks wrong, explain how to appeal.
 
@@ -82,8 +85,24 @@ In the terminal:
 4. **For you to check** (👤): what to do in App Store Connect and on a device.
 
 In the file `<project>/docs/app-store-check.md` (dated heading; if it exists, read it first, summarize what changed, then
-replace it): all of the above, the full table, and a **Notes for Review draft** (English): what the app does, `<fill in>`
-blanks for a demo account if login is needed, how to reach the IAP, features that are easy to miss, why each permission is
-needed. Describe only what the app does today: if something depends on a fix that isn't made yet, such as a missing consent
+replace it): all of the above, the full table, a **screen recording plan** and a **Notes for Review draft**.
+
+The recording plan is the ordered list of steps to film on a physical device with the latest iOS, starting with the app's
+launch: the typical user flow, and, if the app has them, registration, login and account deletion, user-generated content
+with its report and block tools, and reaching paid content.
+
+The Notes draft is in English, with these headings, which follow what App Review asks for in a Guideline 2.1 "Information
+Needed" message for new apps (answering them up front can save a round trip, but doesn't guarantee one):
+1. Screen recording: one line saying what the attached recording shows.
+2. Purpose and audience: what the app does, for whom, the problem it solves.
+3. Setup and access: how to reach the main features, `<fill in>` blanks for a demo account if login is needed, sample files
+   if any, features that are easy to miss, why each permission is needed.
+4. External services: every server, SDK and provider the app uses to work (data, sign-in, payments, AI, analytics), taken
+   from the dependencies and network calls in the code; if there are none, say so.
+5. Regional differences: features or content that change by region, storefront or language, or that it works the same everywhere.
+6. Regulated field or third-party material: the licence or permission to show, with a `<fill in>` blank, or "not applicable".
+7. In-App Purchase: each product, its type, what it unlocks, where Restore is.
+
+Describe only what the app does today: if something depends on a fix that isn't made yet, such as a missing consent
 screen, leave a `<fill in after the fix>` blank, because a false statement to App Review is itself a violation.
 Never write a real password or key. Don't print the full table in the terminal; give the file path.

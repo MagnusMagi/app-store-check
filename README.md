@@ -31,7 +31,7 @@
 - 🧭 **Knows your app first.** It profiles the app (accounts, purchases, AI, user content, permissions, web views) and marks rules that don't apply as ➖.
 - ⚡ **Parallel.** Four read-only Explore agents on Sonnet, one per checklist section. Small projects are scanned without agents.
 - 👤 **Honest about App Store Connect.** What code can't show (privacy labels, demo account, age rating, screenshots) becomes a to-do list for you, never a silent ✅.
-- 📝 **Notes for Review draft.** An English draft to finish and paste into App Store Connect, with a blank for the demo account.
+- 📝 **Notes for Review draft.** An English draft to finish and paste into App Store Connect, under the headings App Review asks for in a Guideline 2.1 "Information Needed" message (purpose, setup, external services, regions, regulated content, IAP), with a blank for the demo account, plus a step list for the screen recording on a device. Paste an "Information Needed" message and it answers that too.
 - 📮 **Rejection mode.** Paste Apple's message and get the cause in your code, the fix and a reply draft.
 - 🌍 **In your language.** Ask in any language and the report comes back in it. Text meant for Apple stays in English.
 - 🛡️ **Report-only.** It doesn't change app code. It writes one report file, then asks what you want to fix.
